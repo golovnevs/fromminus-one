@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "minus-one-zero-one": {
+      "type": "http",
+      "url": "https://fromminus.one/mcp"
+    }
+  }
+}

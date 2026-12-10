@@ -1,0 +1,16 @@
+{
+  "name": "minus-one-zero-one",
+  "description": "−1 0 1 Product Companion by Polina Popova (subscription required).",
+  "owner": {
+    "name": "Polina Popova",
+    "url": "https://fromminus.one"
+  },
+  "plugins": [
+    {
+      "name": "minus-one-zero-one",
+      "source": "./plugins/minus-one-zero-one",
+      "description": "−1 0 1 Product Companion: create your own product from the urge to build something to a first paying customer. Requires a subscription.",
+      "homepage": "https://fromminus.one"
+    }
+  ]
+}
