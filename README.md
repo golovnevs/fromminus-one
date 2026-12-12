@@ -1,22 +1,24 @@
 # −1 0 1 Product Companion
 
 A Claude plugin based on Polina Popova’s **−1 0 1** product-creation methodology. It guides you from
-“I want to create something of my own” to your **first paying customer**: from who you are, for other
-people, and in contact with reality.
+“I want to create something of my own” to your **first paying customer**: a product of your own, for
+other people, and paid for — purpose and profit together, in contact with reality.
 
 Website: **https://fromminus.one**
 
 ## What it does
 
-Claude becomes a warm, non-judgmental companion that walks you through 10 steps:
+Claude becomes a warm, non-judgmental companion that walks you through 8 steps in two stages:
 
-- **Session 1 (about 60 min), −1 → 0:** VALUES, MISSION & direction, MY WHY, THEIR TRANSFORMATION, PRODUCT IDEA
-- **Session 2 (about 60 min):** resources & FORM options, choosing a FORM, TEST HYPOTHESIS
-- **In real life (days to weeks):** running the test, then an honest OFFER and your first payment
+- **Stage −1 → 0, goal: a clear IDEA:** find a direction, set your profit goal, formulate the idea,
+  find who pays and why
+- **Stage 0 → 1, goal: a first paying customer whose transformation happened:** explore shapes,
+  choose the shape, test with people, make an offer and get paid
 
-On the way you build the BUILDING BLOCKS of your product, in your own words: VALUES, MISSION,
-PRODUCT IDEA (MY WHY + THEIR TRANSFORMATION), FORM, TEST HYPOTHESIS and OFFER. The methodology also
-stays with you when you move on to research, design, code, marketing and sales.
+On the way you build the key parts of your product, in your own words: PROFIT GOAL, IDEA
+(THEIR TRANSFORMATION and who pays and why), SHAPE (FORMAT, CHANNEL, BUSINESS MODEL), TEST HYPOTHESIS
+and OFFER. The methodology also stays with you when you move on to research, design, code, marketing
+and sales.
 
 ## Subscription required
 
@@ -45,7 +47,7 @@ Then run `/mcp`, choose `minus-one-zero-one` and authenticate.
 
 - “I want to build my own product, but I don’t have an idea yet.”
 - “I have an idea for an app that helps parents plan meals. Help me understand whether it’s really mine and who it’s for.”
-- “We formulated my PRODUCT IDEA last time. Let’s continue with step 6: resources and FORM options.”
+- “We formulated my IDEA last time. Let’s continue with step 5 and explore shapes.”
 - “Help me design the smallest test of my product with real people.”
 - “My first test results are in. Help me analyze them and decide what’s next.”
 
@@ -55,8 +57,7 @@ All tools are read-only.
 
 | Tool | What it returns |
 | --- | --- |
-| `start_companion` | How the companion behaves and how to start the journey (the skill instructions) |
-| `get_methodology` | The −1 0 1 methodology: definitions, BUILDING BLOCKS, the 10-step map and decision rules |
+| `start_companion` | The companion: how it guides you through the −1 0 1 journey (the methodology itself stays private to the session) |
 | `get_plan_template` | The structure of the product working file (`product-plan.md`) |
 | `account_status` | Whether your access is active, until when, and where to manage it |
 
