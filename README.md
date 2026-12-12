@@ -21,8 +21,8 @@ stays with you when you move on to research, design, code, marketing and sales.
 ## Subscription required
 
 The plugin connects Claude to the −1 0 1 server at `https://fromminus.one/mcp`, which serves the
-methodology to subscribers. Access costs **€50 per month** (VAT included), billed by Paddle, our
-merchant of record. Cancel any time. Subscribe at https://fromminus.one.
+methodology to subscribers. Access costs **€50 per month** (VAT included), billed through Stripe
+with Link as merchant of record. Cancel any time. Subscribe at https://fromminus.one.
 
 The first time Claude uses the plugin, you sign in with the email you subscribed with and a
 one-time code. Without an active subscription the tools return a link to subscribe.
